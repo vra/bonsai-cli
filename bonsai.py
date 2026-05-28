@@ -11,6 +11,10 @@ auto-installs the environment and runs the official generate.sh end-to-end,
 without requiring the full Xcode app or Metal Toolchain (CLT is enough).
 
 Usage:
+    # Zero-install: run directly from GitHub (no clone required)
+    uv run https://raw.githubusercontent.com/vra/bonsai-cli/main/bonsai.py "a tiny bonsai tree on a ceramic plate"
+
+    # Or, with the file local:
     uv run bonsai.py "a tiny bonsai tree on a ceramic plate, soft morning light"
     uv run bonsai.py "..." --size 1248x832 --seed 9909
     uv run bonsai.py "..." --variant binary           # smaller 1-bit variant

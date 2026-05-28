@@ -10,6 +10,13 @@
 </p>
 
 ```bash
+# 直接从 GitHub 运行 —— 不用 clone,不用下载,不用安装
+uv run https://raw.githubusercontent.com/vra/bonsai-cli/main/bonsai.py "一个小猫看电视"
+```
+
+或者,如果你已经把仓库 clone 下来了:
+
+```bash
 uv run bonsai.py "an icy bonsai tree in a rainy forest with snowy mountains, photorealistic"
 ```
 
@@ -45,14 +52,17 @@ Prism ML 出品的 [Bonsai-Image 4B](https://huggingface.co/prism-ml/bonsai-imag
 
 ## 安装
 
-不需要"安装"——`bonsai.py` 是一个带 [PEP 723](https://peps.python.org/pep-0723/) 内联依赖的单文件脚本。
+不需要"安装"——`bonsai.py` 是一个带 [PEP 723](https://peps.python.org/pep-0723/) 内联依赖的单文件脚本。任选一种:
 
 ```bash
-# 克隆仓库
+# A. 直接从 GitHub 运行(本地除了 ~/.bonsai-image/ 不留任何文件)
+uv run https://raw.githubusercontent.com/vra/bonsai-cli/main/bonsai.py "你的 prompt"
+
+# B. 克隆仓库
 git clone https://github.com/vra/bonsai-cli.git
 cd bonsai-cli
 
-# 或者只拿单文件
+# C. 或者只拿单文件
 curl -O https://raw.githubusercontent.com/vra/bonsai-cli/main/bonsai.py
 chmod +x bonsai.py
 ```
@@ -68,7 +78,10 @@ bonsai "你的 prompt"
 ## 用法
 
 ```bash
-# 最简
+# 零安装:直接从 GitHub 跑
+uv run https://raw.githubusercontent.com/vra/bonsai-cli/main/bonsai.py "a tiny bonsai on a ceramic plate, soft morning light"
+
+# 最简(本地有 bonsai.py 时)
 uv run bonsai.py "a tiny bonsai on a ceramic plate, soft morning light"
 
 # 自定义尺寸(宽高都得是 32 的倍数)

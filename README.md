@@ -10,6 +10,13 @@ English · [中文](./README.zh-CN.md) · [AGENTS.md](./AGENTS.md) · [skills/](
 </p>
 
 ```bash
+# Run directly from GitHub — no clone, no download, no install
+uv run https://raw.githubusercontent.com/vra/bonsai-cli/main/bonsai.py "an icy bonsai tree in a rainy forest with snowy mountains, photorealistic"
+```
+
+Or, if you already cloned the repo:
+
+```bash
 uv run bonsai.py "an icy bonsai tree in a rainy forest with snowy mountains, photorealistic"
 ```
 
@@ -45,14 +52,17 @@ Everything heavy (MLX, mflux, diffusion code) is upstream code — this repo is 
 
 ## Install
 
-No install — it's a single self-contained script with [PEP 723](https://peps.python.org/pep-0723/) inline dependencies.
+No install — it's a single self-contained script with [PEP 723](https://peps.python.org/pep-0723/) inline dependencies. Pick one:
 
 ```bash
-# clone
+# A. Run straight from GitHub (no files on disk except ~/.bonsai-image/)
+uv run https://raw.githubusercontent.com/vra/bonsai-cli/main/bonsai.py "your prompt"
+
+# B. Clone the repo
 git clone https://github.com/vra/bonsai-cli.git
 cd bonsai-cli
 
-# or just download the one file
+# C. Or just download the one file
 curl -O https://raw.githubusercontent.com/vra/bonsai-cli/main/bonsai.py
 chmod +x bonsai.py
 ```
@@ -68,7 +78,10 @@ bonsai "your prompt"
 ## Usage
 
 ```bash
-# Simplest
+# Zero-install: run directly from GitHub
+uv run https://raw.githubusercontent.com/vra/bonsai-cli/main/bonsai.py "a tiny bonsai on a ceramic plate, soft morning light"
+
+# Simplest, if you have the file locally
 uv run bonsai.py "a tiny bonsai on a ceramic plate, soft morning light"
 
 # Custom size (width and height must both be multiples of 32)
