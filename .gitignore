@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# uv
+.uv/
+uv.lock
+
+# IDE / editor
+.vscode/
+.idea/
+.DS_Store
+*.swp
+*~
+
+# Test / scratch output (generated images during local testing)
+outputs/
+out/
+*.png
+*.jpg
+*.jpeg
+*.webp
+!docs/**/*.png
+!docs/**/*.jpg
+!assets/**/*.png
+!assets/**/*.jpg
